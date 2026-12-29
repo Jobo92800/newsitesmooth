@@ -7,7 +7,7 @@ get(){ curl -sf -o "$1" "$W/$2/v1/fit/$3/x.${1##*.}" || echo "ÉCHEC $1"; }
 get logo-blanc.png 87a2c5_1529484b750f4af4819417cffd4792fe~mv2.png w_900,h_400
 # Affiches
 P=w_1000,h_1500,q_82
-get affiches/underground.jpg 303ed0_6336859402734faca7866ab2df46909d~mv2.png $P
+get affiches/underground.jpg 303ed0_ca46b9b3c8e342d094f9b56cfb01b39b~mv2.png $P
 get affiches/suit-and-tie.jpg 303ed0_551266f14b7340ecbd0fd19ec84ed347~mv2.png $P
 get affiches/pop-corn.jpg 303ed0_6e76c6139fd34283bacee0b2970b1741~mv2.png $P
 get affiches/noel.jpg 303ed0_19450a572f4243d699f022f2054ae583~mv2.jpg $P
