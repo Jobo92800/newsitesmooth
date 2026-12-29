@@ -330,7 +330,7 @@ ${contenu}
         </div>
       </div>
       <div class="pied-bas">
-        <span>© ${new Date().getFullYear()} Smooth By No-one · Licences 2-11-24879 et 3-11-24880</span>
+        <span>© ${new Date().getFullYear()} Smooth By No-one · Licences LR2213158 et LR23187</span>
         <ul>
           <li><a href="mentions-legales.html">Mentions légales</a></li>
           <li><a href="confidentialite.html">Confidentialité</a></li>
@@ -923,7 +923,7 @@ pages['mentions-legales'] = page({
         <dt>SIRET</dt><dd>851 758 086 00025</dd>
         <dt>Code APE</dt><dd>9001 Z · Arts du spectacle vivant</dd>
         <dt>TVA intracommunautaire</dt><dd>FR69851758086</dd>
-        <dt>Licences d’entrepreneur de spectacles</dt><dd>Licence 2 : 2-11-24879 · Licence 3 : 3-11-24880</dd>
+        <dt>Licences d’entrepreneur de spectacles</dt><dd>Licence 2 : LR2213158 · Licence 3 : LR23187</dd>
         <dt>Responsable de publication</dt><dd>Smooth by No-one</dd>
         <dt>Contact</dt><dd><a href="mailto:${MAIL}">${MAIL}</a> · <a href="tel:${TEL_LIEN}">${TEL}</a></dd>
       </dl>
