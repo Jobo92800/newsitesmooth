@@ -7,12 +7,12 @@ get(){ curl -sf -o "$1" "$W/$2/v1/fit/$3/x.${1##*.}" || echo "ÉCHEC $1"; }
 get logo-blanc.png 87a2c5_1529484b750f4af4819417cffd4792fe~mv2.png w_900,h_400
 # Affiches
 P=w_1000,h_1500,q_82
-get affiches/underground.jpg 303ed0_ca46b9b3c8e342d094f9b56cfb01b39b~mv2.png $P
-get affiches/suit-and-tie.jpg 303ed0_e990ce0cfe8d4455a1b89bab06d53ee7~mv2.png $P
-get affiches/pop-corn.jpg 303ed0_e8092f8cf80945e38a1e0d775bf5e24b~mv2.png $P
+get affiches/underground.jpg 303ed0_6336859402734faca7866ab2df46909d~mv2.png $P
+get affiches/suit-and-tie.jpg 303ed0_551266f14b7340ecbd0fd19ec84ed347~mv2.png $P
+get affiches/pop-corn.jpg 303ed0_6e76c6139fd34283bacee0b2970b1741~mv2.png $P
 get affiches/noel.jpg 303ed0_19450a572f4243d699f022f2054ae583~mv2.jpg $P
 get affiches/halloween.jpg 303ed0_8da3e361c59548d4acd0c4ca7bf949a5~mv2.png $P
-get affiches/performing.jpg 303ed0_4bd22bd04cc04d01bad4b4bcac22dd91~mv2.png $P
+get affiches/performing.jpg 303ed0_66a64d57b8ae48829651809ae98e3829~mv2.png $P
 # Photos de scène
 F=w_1800,h_1800,q_80
 while read n id; do get "photos/$n.jpg" "$id" $F & done <<'L'
@@ -41,9 +41,6 @@ parade 303ed0_86330f108b6348b8a517db680df693b7~mv2.jpeg
 troupe-rouge 303ed0_16e1c8c1c3944374b446588d096c86e7~mv2.jpg
 gatsby 303ed0_9fb1207cf34e4dcca34b48da6e8904a6~mv2.jpg
 groupe-or 303ed0_c9e26dad999f41ccbdecd6b2f34f21c7~mv2.jpg
-coeurs-feu 87a2c5_9da07698a3aa4b99b97ae5a3dd1823e8~mv2.jpg
-scene-violette 87a2c5_e6112ee0ed454f8095acd25e865dab95~mv2.jpg
-duo-rouge 303ed0_080dfa7c1b884148ab56b234a3b93bc4~mv2.jpg
 trio-masques 87a2c5_c62a71a77337457590a0d8824b97da9e~mv2.jpg
 troupe-or 87a2c5_cf9672a053344407b423d2ef57f8ee33~mv2.jpg
 saut-groupe 87a2c5_42c768275df443d29e7a01f0e6fe1c06~mv2.jpg

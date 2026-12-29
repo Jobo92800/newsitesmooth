@@ -39,5 +39,3 @@ suit-and-tie 05 303ed0_c59a188d993d4c0a9c988e833f15216c~mv2.jpg
 suit-and-tie 06 87a2c5_a235f821649247639a832f7ada5e66b9~mv2.jpg
 suit-and-tie 07 87a2c5_d9d990152a0e4f859b44705cb4773de5~mv2.jpg
 suit-and-tie 08 303ed0_9f19690dad0b4700bc8b5a1340f51fb2~mv2.jpg
-suit-and-tie 09 87a2c5_cf0a1908141c49a7b43fef089d5ce704~mv2.jpeg
-suit-and-tie 10 303ed0_41cfef3952f645428d76e1651d91835f~mv2.jpg

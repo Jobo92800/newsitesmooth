@@ -45,6 +45,12 @@ const obsVideo = new IntersectionObserver(entrees => entrees.forEach(e => {
 }), { rootMargin: '200px 0px' });
 document.querySelectorAll('.appel-video, .fond-video').forEach(v => obsVideo.observe(v));
 
+// Fil Instagram : chargé seulement quand on approche du bloc
+const obsFil = new IntersectionObserver(entrees => entrees.forEach(e => {
+  if (e.isIntersecting) { e.target.src = e.target.dataset.src; obsFil.unobserve(e.target); }
+}), { rootMargin: '600px 0px' });
+document.querySelectorAll('.fil-insta iframe').forEach(f => obsFil.observe(f));
+
 // Teasers des spectacles : chargés seulement au clic, avec le son
 document.querySelectorAll('.teaser').forEach(t => {
   const v = t.querySelector('video');

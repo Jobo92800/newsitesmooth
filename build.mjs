@@ -17,6 +17,7 @@ const RESEAUX = {
   instagram: 'https://www.instagram.com/smooth_by_no_one/',
   facebook: 'https://www.facebook.com/smoothbynoone',
   youtube: 'https://www.youtube.com/@smoothbynoone7067',
+  tiktok: 'https://www.tiktok.com/@smoothbynoone',
 };
 
 // ---------- Données ----------
@@ -24,39 +25,38 @@ const RESEAUX = {
 const SPECTACLES = [
   {
     id: 'suit-and-tie', teaser: true, page: 'suitandtie', nom: 'Suit & Tie', nomLong: 'Suit & Tie',
-    affiche: 'suit-and-tie', fond: 'trio-masques',
-    accroche: 'Et si le public décidait vraiment de la fin ?',
-    resume: 'Le seul spectacle interactif à choix multiples : votes en direct, chemins alternatifs, plusieurs fins possibles. Ici, le spectacle change. À chaque fois.',
-    tags: ['Interactif', '90 min', 'Tout public'],
-    infos: [['Durée', '≈ 90 min'], ['Public', 'Tout public'], ['Formats', 'Intégral, dîner-spectacle, interventions']],
+    affiche: 'suit-and-tie', fond: 'trio-masques', couverture: 'assets/img/affiches/suit-and-tie-teaser.jpg',
+    accroche: 'Le public vote. L’histoire change.',
+    resume: 'Un vrai spectacle interactif : le public vote en direct, plusieurs fois, et chaque choix peut faire basculer l’histoire.',
+    tags: ['Interactif', 'Danse et chant live', 'Plusieurs fins'],
+    infos: [['Durée', '≈ 90 min'], ['Public', 'Tout public'], ['Se joue en', 'Spectacle intégral, dîner-spectacle ou plusieurs parties']],
     nouveau: true,
     histoire: [
-      'Suit & Tie est un spectacle interactif à choix multiples, unique en son genre, où <strong>le public influence l’histoire en temps réel</strong> et détermine son déroulement jusqu’à des fins différentes selon les décisions prises.',
-      'Dès les premières minutes, les spectateurs font un choix fondateur : quel parcours narratif suivre, quel point de vue adopter. Ce premier choix conditionne les relations entre les personnages, les situations et la manière dont l’aventure se déploie.',
-      'Tout au long de la soirée, le public vote à plusieurs moments clés. Chaque décision modifie les interactions et oriente le récit vers des chemins distincts, jusqu’à plusieurs fins possibles.',
-      'Porté par une mise en scène élégante, mêlant danse, chant, jeu et interaction, et animé par un maître de cérémonie, Suit & Tie propose une expérience moderne, raffinée et participative, où <strong>aucune représentation ne se ressemble</strong>.',
+      'Suit & Tie est un vrai spectacle interactif, où <strong>le public prend le contrôle de l’histoire</strong>.',
+      'Un premier choix dès les premières minutes, puis d’autres votes aux moments clés. Chaque décision influence les personnages et ouvre la voie à <strong>plusieurs fins possibles</strong>.',
+      'Danse, chant live et comédie se mêlent, guidés par un maître de cérémonie. Chaque représentation est différente.',
     ],
-    cle: 'Un spectacle. Des choix assumés. Et une histoire façonnée par votre public.',
+    cle: 'Et vous, quel choix feriez-vous ?',
     contenu: [
-      ['Une histoire évolutive', 'Façonnée en direct par les votes du public, avec plusieurs fins possibles.'],
-      ['Un maître de cérémonie', 'Fil conducteur de l’expérience, présent du début à la fin.'],
-      ['Danse, chant et jeu', 'Au service d’une narration rythmée et élégante.'],
-      ['Une mise en scène immersive', 'Pensée pour impliquer la salle et marquer les esprits.'],
-      ['Effets visuels et pyrotechnie d’intérieur', 'Selon réglementation et configuration du lieu.'],
-      ['Des costumes haut de gamme', 'Raffinés et renouvelés tout au long du spectacle.'],
+      ['Le vote du public', 'En direct, à plusieurs moments clés du spectacle.'],
+      ['Un maître de cérémonie', 'Fil conducteur de l’expérience, du début à la fin.'],
+      ['Danse, chant live et comédie', 'Au service de l’histoire.'],
+      ['Des tableaux et univers variés', 'Qui évoluent au fil du spectacle.'],
+      ['Des costumes renouvelés', 'Tout au long de la représentation.'],
+      ['Effets visuels et pyrotechnie d’intérieur', 'Selon les possibilités du lieu.'],
     ],
   },
   {
-    id: 'underground', teaser: true, page: 'underground', nom: 'Underground', nomLong: 'Underground : le Monde Caché',
+    id: 'underground', teaser: true, page: 'underground', nom: 'Underground', nomLong: 'Underground : le Monde Caché',
     affiche: 'underground', fond: 'pyro',
-    accroche: 'Un film de danse à l’américaine, joué en live.',
-    resume: 'Danse classique, hip-hop, chant, effets visuels et pyrotechnie : suivez Jade dans un monde secret où chaque pas révèle un mystère.',
-    tags: ['Danse', '80 min', 'Famille'],
+    accroche: 'Deux mondes qui n’auraient jamais dû se rencontrer.',
+    resume: 'Un film à l’américaine, mais sur scène. Danse classique, hip-hop, chant et théâtre : suivez Jade dans un monde secret.',
+    tags: ['Danse', 'Chant', 'Théâtre'],
     infos: [['Durée', '≈ 80 min'], ['Public', 'Tout public'], ['Diffusion', 'Toute l’année']],
     histoire: [
-      'Plongez dans l’Underground, un monde secret plein de mystères à découvrir. Vous y suivrez <strong>Jade</strong>, une jeune femme aux rêves fascinants, prête à explorer l’inconnu. Mais attention : les choses ne sont pas toujours ce qu’elles semblent être.',
-      'Ce spectacle de danse innovant, alliant <strong>hip-hop et ballet</strong>, l’entraîne dans un voyage éblouissant où chaque pas révèle un mystère. Entre rires, surprises et découvertes, l’aventure émerveille enfants et adultes.',
-      'Laissez-vous emporter dans un monde où la danse est la langue secrète de l’Underground. Un show puissant, moderne et fédérateur, où l’énergie et l’émotion ne s’arrêtent jamais.',
+      '<strong>Jade</strong> rêve d’inconnu. Elle va découvrir l’Underground, un monde secret où les choses ne sont pas toujours ce qu’elles semblent être.',
+      'Ballet d’un côté, hip-hop de l’autre : deux univers se croisent, s’affrontent et se répondent. Entre rires, surprises et émotions, <strong>chaque pas de danse révèle un mystère</strong>.',
+      'Une vraie histoire, de vrais personnages, pour les enfants comme pour les adultes.',
     ],
     cle: 'Préparez-vous à ne pas être prêt…',
     contenu: [
@@ -71,14 +71,14 @@ const SPECTACLES = [
   {
     id: 'pop-corn', teaser: true, page: 'pop-corn', nom: 'Pop-Corn Show', nomLong: 'Pop-Corn Show',
     affiche: 'pop-corn', fond: 'danseuses-jaunes', appel: 'pop-corn-scene',
-    accroche: 'Le cinéma se regarde… Pop-Corn Show se vit.',
-    resume: 'Elena et Silas sont propulsés au cœur du cinéma : chevaliers, ninjas, dinosaures… Danse, théâtre, humour, vidéo et interactions avec le public.',
-    tags: ['Cinéma', '80 min', 'Famille'],
+    accroche: 'Le cinéma ne se regarde plus. Il se vit !',
+    resume: 'Elena et Silas passent de l’autre côté de l’écran : chevaliers, ninjas, dinosaures… Un spectacle familial où le cinéma prend vie.',
+    tags: ['Danse', 'Théâtre', 'Humour'],
     infos: [['Durée', '≈ 80 min'], ['Public', 'Tout public'], ['Diffusion', 'Toute l’année']],
     histoire: [
-      '<strong>Elena et Silas</strong>, deux meilleurs amis que rien ne sépare, viennent assister à la projection de « La Quête des Mondes 2 ». Mais leur séance va rapidement prendre une tournure totalement inattendue…',
-      'Propulsés au cœur du cinéma, ils traversent des univers aussi cultes qu’imprévisibles : chevaliers, ninjas, dinosaures et bien d’autres rencontres surprenantes.',
-      'Mêlant danse en tout genre, théâtre, humour, vidéo et <strong>interactions avec le public</strong>, Pop-Corn Show embarque petits et grands dans une aventure rythmée où les codes du cinéma prennent vie sur scène.',
+      '<strong>Elena et Silas</strong>, deux meilleurs amis, viennent voir « La Quête des Mondes 2 ». Mais la séance ne se passe pas du tout comme prévu…',
+      'Les voilà propulsés dans le film ! Chevaliers, ninjas, dinosaures : ils traversent des univers cultes et imprévisibles.',
+      'Danse, théâtre, humour, vidéo et <strong>interactions avec le public</strong> : petits et grands embarquent avec eux.',
     ],
     cle: 'Et si, cette fois, les héros du film… c’était vous ?',
     contenu: [
@@ -91,16 +91,16 @@ const SPECTACLES = [
     ],
   },
   {
-    id: 'halloween', teaser: true, page: 'halloween', nom: 'Sweet Dreams', nomLong: 'Halloween : Sweet Dreams',
+    id: 'halloween', teaser: true, page: 'halloween', nom: 'Sweet Dreams', nomLong: 'Halloween : Sweet Dreams',
     affiche: 'halloween', fond: 'groupe-rouge', cadrage: '50% 20%', saison: 'Halloween',
     accroche: 'Entrez dans le rêve… si vous osez.',
-    resume: 'Terrence réveille sans le vouloir sorcières, vampires et loups-garous. Frissons maîtrisés, magie et pyrotechnie, dès 6 ans.',
-    tags: ['Halloween', '80 min', 'Dès 6 ans'],
+    resume: 'Terrence a touché le mauvais objet, au mauvais endroit. Sorcières, vampires et zombies se réveillent… Des frissons pour toute la famille.',
+    tags: ['Danse', 'Frissons et magie', 'Dès 6 ans'],
     infos: [['Durée', '≈ 80 min'], ['Public', 'Dès 6 ans'], ['Saison', 'Halloween']],
     histoire: [
-      'Dans Halloween : Sweet Dreams, <strong>Terrence</strong> se retrouve plongé au cœur d’un univers étrange et fascinant après avoir commis une erreur aux lourdes conséquences. En touchant le mauvais objet, au mauvais endroit, il réveille les créatures les plus emblématiques d’Halloween.',
-      'Sorcières, vampires, zombies, loups-garous : chaque apparition devient un défi, chaque rencontre une épreuve à traverser, dans un univers où rêve et cauchemar se confondent.',
-      'Porté par une mise en scène immersive, des chorégraphies puissantes et des costumes spectaculaires, le spectacle mêle frissons et magie <strong>sans jamais perdre son esprit familial</strong>. Terrence y découvre que le courage, l’amitié et la solidarité sont les seules clés pour affronter ses peurs… et peut-être se réveiller.',
+      '<strong>Terrence</strong> a touché le mauvais objet, au mauvais endroit. Sans le vouloir, il vient de réveiller toutes les créatures d’Halloween.',
+      'Sorcières, vampires, zombies, loups-garous : chaque rencontre est une épreuve, dans un monde où rêve et cauchemar se confondent.',
+      'Pour se réveiller, il lui faudra du courage et de bons amis. Des frissons, de la magie et de l’humour, <strong>toujours en famille</strong>.',
     ],
     cle: 'Un spectacle d’Halloween visuel, rythmé et accessible à tous.',
     contenu: [
@@ -113,11 +113,11 @@ const SPECTACLES = [
     ],
   },
   {
-    id: 'noel', page: 'noel-la-nouvelle-equipe', nom: 'Noël', nomLong: 'Noël : la Nouvelle Équipe',
+    id: 'noel', page: 'noel-la-nouvelle-equipe', nom: 'Noël', nomLong: 'Noël : la Nouvelle Équipe',
     affiche: 'noel', fond: 'noel-rennes', saison: 'Noël',
     accroche: 'Cette année, Noël recrute !',
     resume: 'Charlie est missionnée par le Père Noël pour former une toute nouvelle équipe. Danse, chant et personnages déjantés, en 45 ou 80 minutes.',
-    tags: ['Noël', '45 ou 80 min', 'Famille'],
+    tags: ['Danse', 'Chant', 'Personnages déjantés'],
     infos: [['Durée', '45 ou 80 min'], ['Public', 'Tout public'], ['Saison', 'Fêtes de fin d’année']],
     histoire: [
       'Rejoignez l’aventure magique de <strong>Charlie</strong>, missionnée par le Père Noël en personne : former une toute nouvelle équipe dédiée à la distribution des cadeaux.',
@@ -143,9 +143,6 @@ const ARTISTES = [
   ['volka', 'Romain « Volka »', 'Danseur'],
   ['anais', 'Anaïs', 'Danseuse · Chanteuse'],
   ['lison', 'Lison', 'Danseuse'],
-  ['thibaut', 'Thibaut', 'Danseur'],
-  ['kevin', 'Kevin', 'Danseur'],
-  ['leo', 'Léo', 'Danseur'],
   ['julie', 'Julie', 'Danseuse'],
   ['mathilde', 'Mathilde', 'Danseuse'],
   ['samantha', 'Samantha', 'Chanteuse'],
@@ -199,6 +196,7 @@ const ICONES = {
   instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>',
   facebook: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9z"/></svg>',
   youtube: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12c0 1.6.1 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>',
+  tiktok: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3h-3.2v12.4a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V9.6a5.9 5.9 0 1 0 5.02 5.8V9.1a7.3 7.3 0 0 0 4 1.2V7.1a4.1 4.1 0 0 1-4-4.1z"/></svg>',
 };
 const btn = (href, texte, cls = '') => `<a class="btn ${cls}" href="${href}">${texte} ${ICONES.fleche}</a>`;
 
@@ -304,6 +302,7 @@ ${contenu}
             <a href="${RESEAUX.instagram}" aria-label="Instagram" target="_blank" rel="noopener">${ICONES.instagram}</a>
             <a href="${RESEAUX.facebook}" aria-label="Facebook" target="_blank" rel="noopener">${ICONES.facebook}</a>
             <a href="${RESEAUX.youtube}" aria-label="YouTube" target="_blank" rel="noopener">${ICONES.youtube}</a>
+            <a href="${RESEAUX.tiktok}" aria-label="TikTok" target="_blank" rel="noopener">${ICONES.tiktok}</a>
           </div>
         </div>
         <div>
@@ -373,6 +372,25 @@ const bandeArtistes = () => `
       </div>
       <div class="artistes-bande">
         ${ARTISTES.map(([f, n, r]) => `<figure class="artiste"><div class="artiste-photo"><img src="assets/img/artistes/${f}.jpg" alt="${n}" loading="lazy"></div><figcaption><b>${n}</b><span>${r}</span></figcaption></figure>`).join('\n        ')}
+      </div>
+    </section>`;
+
+// Fil Instagram : cadre officiel fourni par Instagram (6 dernières publications), chargé à l'approche du bloc
+const sectionReseaux = () => `
+    <section class="section" aria-labelledby="t-reseaux">
+      <div class="wrap suivez">
+        <div class="apparait">
+          <p class="surtitre">Suivez-nous</p>
+          <h2 class="titre titre-l" id="t-reseaux">Les coulisses, <span class="serif">c’est ici</span></h2>
+          <p class="chapo">Répétitions, spectacles, nouvelles dates : rejoignez-nous sur les réseaux.</p>
+          <div class="suivez-liens">
+            ${[['instagram', 'Instagram', '@smooth_by_no_one', 'S’abonner'], ['facebook', 'Facebook', 'Smooth By No-one', 'Suivre'], ['youtube', 'YouTube', 'Teasers et vidéos', 'S’abonner'], ['tiktok', 'TikTok', '@smoothbynoone', 'Suivre']].map(([r, nom, detail, action]) => `<a class="suivez-lien" href="${RESEAUX[r]}" target="_blank" rel="noopener"><span class="suivez-icone">${ICONES[r]}</span><span><b>${nom}</b><small>${detail}</small></span><em>${action} ${ICONES.fleche}</em></a>`).join('\n            ')}
+          </div>
+        </div>
+        <div class="fil-insta apparait" data-delai="1">
+          <iframe data-src="${RESEAUX.instagram}embed/" title="Dernières publications Instagram de Smooth By No-one" scrolling="no" credentialless></iframe>
+          <a href="${RESEAUX.instagram}" target="_blank" rel="noopener">Voir toutes les publications ${ICONES.fleche}</a>
+        </div>
       </div>
     </section>`;
 
@@ -479,12 +497,12 @@ pages.index = page({
     <section class="section" style="padding-top:0" aria-labelledby="t-focus">
       <div class="wrap">
         <div class="focus apparait">
-          <img src="assets/img/photos/coeurs-feu.jpg" alt="Suit & Tie, numéro de feu sur scène" loading="lazy">
+          <img src="assets/img/photos/trio-masques.jpg" alt="Suit & Tie, trois personnages masqués sur scène" loading="lazy">
           <div class="focus-grille">
             <div>
               <p class="surtitre">Nouveauté · Suit & Tie</p>
               <h2 class="titre titre-l" id="t-focus">Et si le public décidait <span class="serif">de la fin ?</span></h2>
-              <p class="chapo" style="margin:22px 0 30px">Le seul spectacle interactif à choix multiples. Votes en direct, chemins alternatifs, plusieurs fins possibles.</p>
+              <p class="chapo" style="margin:22px 0 30px">Un vrai spectacle interactif : le public vote en direct, plusieurs fois, et chaque choix peut faire basculer l’histoire.</p>
               ${btn('suitandtie.html', 'Vivre l’expérience Suit & Tie')}
             </div>
             <div class="vote" aria-live="polite">
@@ -538,6 +556,7 @@ pages.index = page({
     </section>
 ${bandeArtistes()}
 ${sectionClients()}
+${sectionReseaux()}
 ${appelFinal()}`,
 });
 
@@ -618,7 +637,7 @@ ${s.teaser ? `
           </div>
         </div>
         <div class="teaser apparait">
-          <video class="teaser-video" controls playsinline preload="none" poster="assets/img/photos/${s.fond}.jpg"
+          <video class="teaser-video" controls playsinline preload="none" poster="${s.couverture || `assets/img/photos/${s.fond}.jpg`}"
             data-src-480="assets/video/teaser-${s.id}-480.mp4" data-src-720="assets/video/teaser-${s.id}-720.mp4" aria-label="Teaser du spectacle ${s.nomLong}"></video>
           <button class="teaser-lancer" type="button" aria-label="Lancer le teaser de ${s.nomLong}">
             <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></span>
@@ -636,7 +655,7 @@ ${s.teaser ? `
         </div>
         <div class="texte apparait" data-delai="1">
           ${s.histoire.map(p => `<p>${p}</p>`).join('\n          ')}
-          <p>Le spectacle est <strong>entièrement adaptable</strong> : mise en scène et technique modulables selon les formats, les lieux et les contraintes de programmation.</p>
+          <p>La mise en scène et la technique <strong>s’adaptent à votre lieu</strong> et à votre programmation.</p>
         </div>
       </div>
     </section>
@@ -785,7 +804,7 @@ pages.nosartistes = page({
 ${appelFinal('Envie de les voir <span class="serif">sur votre scène ?</span>', 'groupe-rouge')}`,
 });
 
-const photosGalerie = ['feu-lumieres', 'voile-blanc', 'costumes-blancs', 'masques', 'danseuses-jaunes', 'trio-bleu', 'voile-rose', 'breakdance', 'trio-rouge', 'echassiers-led', 'chanteuse', 'feu-nb', 'duo-jaune', 'fumee', 'pyro', 'danseuse-nb', 'groupe-rouge', 'noel-rennes', 'plage', 'feu-chateau', 'parade', 'troupe-rouge', 'gatsby', 'groupe-or', 'coeurs-feu', 'scene-violette', 'duo-rouge', 'trio-masques', 'troupe-or', 'saut-groupe'];
+const photosGalerie = ['feu-lumieres', 'voile-blanc', 'costumes-blancs', 'masques', 'danseuses-jaunes', 'trio-bleu', 'voile-rose', 'breakdance', 'trio-rouge', 'echassiers-led', 'chanteuse', 'feu-nb', 'duo-jaune', 'fumee', 'pyro', 'danseuse-nb', 'groupe-rouge', 'noel-rennes', 'plage', 'feu-chateau', 'parade', 'troupe-rouge', 'gatsby', 'trio-masques', 'troupe-or', 'saut-groupe'];
 pages.galerie = page({
   id: 'galerie',
   titre: 'Galerie photos et vidéos · Smooth By No-one',
@@ -836,6 +855,7 @@ pages.contact = page({
             <a href="${RESEAUX.instagram}" aria-label="Instagram" target="_blank" rel="noopener">${ICONES.instagram}</a>
             <a href="${RESEAUX.facebook}" aria-label="Facebook" target="_blank" rel="noopener">${ICONES.facebook}</a>
             <a href="${RESEAUX.youtube}" aria-label="YouTube" target="_blank" rel="noopener">${ICONES.youtube}</a>
+            <a href="${RESEAUX.tiktok}" aria-label="TikTok" target="_blank" rel="noopener">${ICONES.tiktok}</a>
           </div>
         </div>
         <form class="formulaire apparait" data-delai="1" name="contact" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="site-web">
@@ -927,6 +947,8 @@ pages.confidentialite = page({
       <p>Lorsque vous utilisez le formulaire de contact, nous recevons les informations que vous saisissez : nom, prénom, e-mail, téléphone, établissement et détails de votre projet. Aucune donnée de paiement n’est collectée sur ce site.</p>
       <h2>Utilisation</h2>
       <p>Ces informations servent uniquement à répondre à votre demande et à préparer une proposition. Elles ne sont ni vendues ni cédées à des tiers.</p>
+      <h2>Contenus Instagram</h2>
+      <p>La page d’accueil affiche nos dernières publications dans un cadre fourni par Instagram (Meta). À l’affichage de ce cadre, Instagram reçoit des données techniques, comme votre adresse IP, et peut déposer des cookies selon ses propres règles.</p>
       <h2>Conservation et hébergement</h2>
       <p>Les messages du formulaire sont transmis par notre hébergeur (Netlify) et conservés le temps nécessaire au traitement de votre demande et au suivi de la relation commerciale.</p>
       <h2>Vos droits</h2>

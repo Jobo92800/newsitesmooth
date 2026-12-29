@@ -436,6 +436,29 @@ button { font: inherit; color: inherit; }
 @media (max-width: 980px) { .clients { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 560px) { .clients { grid-template-columns: repeat(3, 1fr); gap: 8px; } }
 
+/* Suivez-nous */
+.suivez { display: grid; grid-template-columns: 1fr minmax(0, 540px); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.suivez .chapo { margin: 22px 0 32px; }
+.suivez-liens { display: grid; gap: 10px; }
+.suivez-lien {
+  display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 16px; padding: 12px 20px 12px 12px;
+  border: 1px solid var(--trait-fort); border-radius: var(--rayon); background: var(--noir-2); text-decoration: none;
+  transition: border-color .3s, transform .3s var(--ease);
+}
+.suivez-lien:hover { border-color: var(--or); transform: translateX(4px); }
+.suivez-icone { width: 48px; height: 48px; border-radius: 10px; display: grid; place-items: center; background: var(--or); color: var(--noir); }
+.suivez-icone svg { width: 22px; height: 22px; }
+.suivez-lien b, .suivez-lien small { display: block; line-height: 1.35; }
+.suivez-lien small { font-size: 14px; color: var(--gris); }
+.suivez-lien em { font-style: normal; font-weight: 700; font-size: 14.5px; color: var(--or); display: inline-flex; align-items: center; gap: 8px; }
+.suivez-lien em svg { width: 16px; height: 16px; }
+.fil-insta { container-type: inline-size; border-radius: var(--rayon); overflow: hidden; background: #fff; color: #0c0b0a; }
+/* En-tête du cadre Instagram (158 px) + deux rangées de vignettes carrées */
+.fil-insta iframe { display: block; width: 100%; height: calc(158px + 66.67cqw); border: 0; background: #fff; }
+.fil-insta a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 16px; font-weight: 700; font-size: 15px; text-decoration: none; }
+.fil-insta a svg { width: 16px; height: 16px; }
+@media (max-width: 980px) { .suivez { grid-template-columns: 1fr; } .fil-insta { max-width: 540px; } }
+
 /* Appel final */
 .appel { position: relative; overflow: hidden; isolation: isolate; text-align: center; padding: clamp(100px, 14vw, 200px) 0; }
 .appel > img, .appel > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; background: var(--noir); }
